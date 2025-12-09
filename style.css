@@ -1,0 +1,213 @@
+.services-section {
+  padding: 120px 30px 50px;
+  background: #111;
+  color: #d4af37;
+  font-family: 'Playfair Display', serif;
+  text-align: center;
+}
+
+.services-section h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+}
+
+.services-section .loc {
+  font-size: 20px;
+  margin-bottom: 40px;
+  color: #d4af37;
+}
+
+.services-section h3 {
+  font-size: 28px;
+  margin: 40px 0 20px;
+  border-bottom: 2px solid #d4af37;
+  display: inline-block;
+  padding-bottom: 5px;
+  letter-spacing: 1px;
+}
+
+.services-table {
+  width: 90%;
+  max-width: 800px;
+  margin: 0 auto 40px;
+  border-collapse: collapse;
+  background: #222;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.services-table th,
+.services-table td {
+  padding: 15px 20px;
+  color: #d4af37;
+  text-align: left;
+}
+
+.services-table th {
+  background: #000;
+  font-size: 18px;
+}
+
+.services-table tr:nth-child(odd) {
+  background: rgb(12, 12, 12);
+}
+
+.services-table button {
+  background: #d4af37;
+  color: #000;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.services-table button:hover {
+  background: #f0d27a;
+  transform: scale(1.05);
+}
+
+@media screen and (max-width: 768px) {
+  .services-table {
+      width: 100%;
+  }
+
+  .services-section h3 {
+      font-size: 24px;
+  }
+}
+
+.social-media {
+  text-align: center;
+  padding: 20px 0;
+  background: #111;
+}
+
+.social-media a {
+  color: #d4af37;
+  margin: 0 15px;
+  font-size: 30px;
+  text-decoration: none;
+}
+
+.social-media a:hover {
+  color: white;
+}
+
+
+
+
+
+.img-box{
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+   flex-wrap: wrap;
+            
+
+ 
+    
+
+
+}
+.img-box img{
+           margin-bottom: 15xpx;
+            width: 200px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+            transition: 0.4 s;
+
+}
+.text{
+    color: rgb(149, 0, 255);
+    font-size: 30px;
+}
+.col-sm-9{
+    font-size: 20px;
+
+}
+.col{
+    text-align: center;
+}
+.FOUNDER{
+    width: 270px;
+}
+
+.social-media {
+  text-align: center;
+  padding: 20px 0;
+  background: #111; 
+}
+
+.social-media a {
+  color: #d4af37;        /* Gold color */
+  margin: 0 15px;
+  font-size: 30px;       /* Size of icons */
+  text-decoration: none;
+}
+
+.social-media a:hover {
+  color: white;
+}
+
+
+
+
+
+
+
+
+.reach {
+  background-color: green;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.reach:hover {
+  background-color: darkgreen;
+}
+
+.social-media {
+  text-align: center;
+  padding: 10px 0;
+}
+
+.social-media a {
+  color: #d4af37;
+  margin: 0 15px;
+  font-size: 30px;
+  text-decoration: none;
+}
+
+.social-media a:hover {
+  color: white;
+}
+
+/* Mobile Fixes */
+@media (max-width: 600px) {
+  nav img {
+      width: 55px;
+  }
+
+  h1 {
+      font-size: 26px;
+  }
+
+  h2 {
+      font-size: 20px;
+  }
+
+  .reach {
+      width: 90%;
+      font-size: 18px;
+  }
+}
